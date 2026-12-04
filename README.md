@@ -415,4 +415,19 @@ Geen websitebestanden gewijzigd.
 ccd
 
 </details>
+
+<details>
+<summary>04-12-2026 13:48:34 (UTC+01:00) | Opslaan | ehijzengsf | 2 gewijzigde bestanden (+27/−0)</summary>
+
+- **Uitgevoerd door:** ehijzengsf
+- **Branch:** main
+- **Websitebestanden na deze actie:** 7
+- **Vorige opgeslagen versie:** [559c83537c32416b6557293556f82fd8ca140009](https://github.com/ehijzengsf/demo_basis_tags/commit/559c83537c32416b6557293556f82fd8ca140009)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| sinterklaas.html | Nieuw | 14 | 0 |
+| stoomboot.html | Nieuw | 13 | 0 |
+
+</details>
 <!-- arhc-weblab:log:end -->
