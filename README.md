@@ -470,4 +470,18 @@ Geen websitebestanden gewijzigd.
 | index.html | Aangepast | 1 | 1 |
 
 </details>
+
+<details>
+<summary>04-12-2026 13:52:07 (UTC+01:00) | Opslaan | ehijzengsf | 1 gewijzigde bestanden (+0/−7)</summary>
+
+- **Uitgevoerd door:** ehijzengsf
+- **Branch:** main
+- **Websitebestanden na deze actie:** 7
+- **Vorige opgeslagen versie:** [451d51f450535036afea4b063e2ec8058a9dae46](https://github.com/ehijzengsf/demo_basis_tags/commit/451d51f450535036afea4b063e2ec8058a9dae46)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 0 | 7 |
+
+</details>
 <!-- arhc-weblab:log:end -->
